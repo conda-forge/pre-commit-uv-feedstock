@@ -1,5 +1,5 @@
 {% set name = "pre-commit-uv" %}
-{% set version = "4.4.4" %}
+{% set version = "4.4.5" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pre_commit_uv-{{ version }}.tar.gz
-  sha256: 0d24adfe6e4c59680683c4372bd0237030fa00f9f76a429cc6a0880a680b150c
+  sha256: d9934e549b6dcfff96f2e0f9091947cb4d45d0a6e22607ec59f6b37db27069d6
 
 build:
   noarch: python
