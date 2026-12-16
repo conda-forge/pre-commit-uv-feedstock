@@ -1,5 +1,5 @@
 {% set name = "pre-commit-uv" %}
-{% set version = "4.4.6" %}
+{% set version = "4.4.7" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pre_commit_uv-{{ version }}.tar.gz
-  sha256: 954de82a9e17b835ede9706a8d94997329ca1ec2acc112e51ee2ce80da6f7c57
+  sha256: 1cbdf3cab9bdc81ed06b0b10266f333e419f843713f0566000f735a7bd712449
 
 build:
   noarch: python
@@ -20,7 +20,8 @@ requirements:
     - hatch-fancy-pypi-readme >=25.1
     - hatch-vcs >=0.5
     - hatchling >=1.32.4
-    - python-sbom >=0.1.2
+    - python-sbom >=0.6
+    - python-sbom-backend >=0.1
     - pip
   run:
     - python >={{ python_min }}
